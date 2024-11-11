@@ -1,43 +1,9 @@
-@font-face {
-  font-family: "Montserrat";
-  src: url("../fonts/Montserrat/static/Montserrat-Regular.ttf") format("ttf");
-  font-weight: normal;
-  font-style: normal;
-}
-@font-face {
-  font-family: "Montserrat";
-  src: url("../fonts/Montserrat/static/Montserrat-Italic.ttf") format("ttf");
-  font-weight: normal;
-  font-style: italic;
-}
-@font-face {
-  font-family: "Montserrat";
-  src: url("../fonts/Montserrat/static/Montserrat-Bold.ttf") format("ttf");
-  font-weight: bold;
-  font-style: normal;
-}
-@font-face {
-  font-family: "Allura";
-  src: url("../fonts/Allura/Allura-Regular.ttf") format("ttf");
-  font-weight: normal;
-  font-style: normal;
-}
+@import "base/base";
+@import "component/contact-us.scss";
+@import "abstract/constants";
+@import "layouts/wrapper";
 
-html {
-}
-
-body {
-  font-family: "Montserrat", sans-serif;
-}
-
-.wrapper {
-  width: 1440px;
-  // margin: auto;
-  // display: flex;
-  background-color: rgb(154, 154, 210);
-}
-
-// .header {
-//   display: flex;
-//   justify-content: center;
+// .wrapper {
+//   width: 1440px;
+//   background-color: rgb(154, 154, 210);
 // }
