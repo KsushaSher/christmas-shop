@@ -1,0 +1,33 @@
+@import "../abstract/constants";
+
+.header {
+  background: $color-static-white;
+  padding: 12px 0;
+  @include action_small();
+  color: $color-text-dark;
+}
+.header__wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  color: $color-text-dark;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  padding: 8px 20px;
+}
+.navigation {
+  color: $color-text-dark;
+  display: flex;
+  padding: 0;
+  gap: 8px;
+  li {
+    list-style: none;
+    padding: 12px 20px;
+    cursor: pointer;
+  }
+}
