@@ -3,8 +3,6 @@
 @import "abstract/constants";
 @import "layouts/wrapper";
 @import "layouts/header";
-
-// .wrapper {
-//   width: 1440px;
-//   background-color: rgb(154, 154, 210);
-// }
+@import "layouts/_hero.scss";
+@import "layouts/_about.scss";
+@import "./fonts.scss";

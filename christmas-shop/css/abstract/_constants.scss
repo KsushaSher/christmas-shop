@@ -14,16 +14,16 @@ $color-content-background: #ecf3f8;
 $color-overlay: #181c29cc;
 $color-text-dark: #181c29;
 
-$content-width: 900px;
+$content-width: 1276px;
 $tablet-width: 768px;
 $mobile-width: 380px;
 
 @mixin header_1 {
   font-family: "Montserrat";
   font-size: 32px;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 150%;
-  letter-spacing: 18%;
+  letter-spacing: 5.76px;
   text-transform: uppercase;
 }
 @mixin header_2 {
@@ -31,7 +31,7 @@ $mobile-width: 380px;
   font-size: 24px;
   font-weight: 600;
   line-height: 152%;
-  letter-spacing: 16%;
+  letter-spacing: 3.84px;
   text-transform: uppercase;
 }
 @mixin header_3 {
@@ -39,7 +39,7 @@ $mobile-width: 380px;
   font-size: 16px;
   font-weight: 600;
   line-height: 152%;
-  letter-spacing: 8%;
+  letter-spacing: 1.28px;
   text-transform: uppercase;
 }
 @mixin header_4 {
@@ -47,7 +47,7 @@ $mobile-width: 380px;
   font-size: 12px;
   font-weight: 600;
   line-height: 130%;
-  letter-spacing: 5%;
+  letter-spacing: 0.6px;
   text-transform: uppercase;
 }
 @mixin paragraph {
@@ -61,7 +61,7 @@ $mobile-width: 380px;
   font-size: 24px;
   font-weight: 600;
   line-height: 152%;
-  letter-spacing: 16%;
+  letter-spacing: 3.84px;
   text-transform: uppercase;
 }
 @mixin action_small {
@@ -69,7 +69,7 @@ $mobile-width: 380px;
   font-size: 12px;
   font-weight: 400;
   line-height: 130%;
-  letter-spacing: 5%;
+  letter-spacing: 0.6px;
   text-transform: uppercase;
 }
 @mixin caption {
@@ -77,7 +77,7 @@ $mobile-width: 380px;
   font-size: 24px;
   font-weight: 400;
   line-height: 100%;
-  letter-spacing: 5%;
+  letter-spacing: 1.2px;
 }
 @mixin slider_text {
   font-family: "Montserrat";
