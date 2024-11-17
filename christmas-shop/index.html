@@ -16,9 +16,9 @@
         <nav class="header__navigation">
           <ul class="navigation">
             <li><a href="./gifts.html">GIFTS</a></li>
-            <li>ABOUT</li>
-            <li>BEST</li>
-            <li>CONTACTS</li>
+            <li><a href="./index.html#about">ABOUT</a></li>
+            <li><a href="./index.html#best">BEST</a></li>
+            <li><a href="./index.html#footer">CONTACTS</a></li>
           </ul>
         </nav>
       </div>
@@ -29,12 +29,14 @@
           <div class="hero__content">
             <p class="caption">Merry Christmas</p>
             <h1 class="hero-text">Gift yourself the magic of new possibilities</h1>
-            <button type="button" class="hero__content_button">Explore Magical Gifts</button>
+            <a href="./gifts.html">
+              <button type="button" class="hero__content_button">Explore Magical Gifts</button>
+            </a>
             <p class="caption">and Happy New Year</p>
           </div>
         </div>
       </section>
-      <section class="about">
+      <section class="about" id="about">
         <div class="wrapper about__wrapper">
           <div class="content">
             <p class="caption red-caption">About</p>
@@ -72,7 +74,7 @@
         </div>
       </section>
 
-      <section class="best-gifts">
+      <section class="best-gifts" id="best">
         <div class="wrapper">
           <div class="best-gifts__title">
             <p class="caption">Best Gifts</p>
@@ -116,7 +118,9 @@
             <h2 class="cta__content_text">
               Ready to start your journey to a better version of yourself?
             </h2>
-            <button type="button" class="hero__content_button">Explore Magical Gifts</button>
+            <a href="./gifts.html">
+              <button type="button" class="hero__content_button">Explore Magical Gifts</button>
+            </a>
             <p class="caption">The New Year is Coming Soon...</p>
             <div class="timer">
               <div class="timer_section">
@@ -146,7 +150,7 @@
         </div>
       </section>
     </main>
-    <footer>
+    <footer id="footer">
       <div class="wrapper">
         <div class="footer__contacts">
           <div class="contacts_card phone">
@@ -157,7 +161,12 @@
 
           <div class="contacts_card place">
             <div class="ico_сhristmas-tree"></div>
-            <p class="footer__contacts_info">Magic forest</p>
+            <a
+              target="_blank"
+              href="https://maps.app.goo.gl/HXtZ5B4AgKbL3GZu8"
+              class="footer__contacts_info"
+              >Magic forest</a
+            >
             <h3>meet us</h3>
           </div>
 
@@ -176,7 +185,9 @@
             <img src="./assets/svg/X.svg" alt="icon-x" class="icon">
           </div>
           <p class="footer__info">© Copyright 2025, All Rights Reserved</p>
-          <p class="caption footer_caption">Made in Rolling Scopes School</p>
+          <a href="https://rs.school/" target="_blank">
+            <p class="caption footer_caption">Made in Rolling Scopes School</p>
+          </a>
         </div>
       </div>
     </footer>

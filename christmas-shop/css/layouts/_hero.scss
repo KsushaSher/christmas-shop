@@ -34,8 +34,14 @@
 .hero__content_button {
   border-radius: 20px;
   padding: 20px 32px;
+  cursor: pointer;
   border: none;
   color: $color-static-white;
   background-color: $color-text-dark;
   @include action_small();
+  transition: 0.3s;
+  &:hover {
+    background-color: $color-static-white;
+    color: $color-text-dark;
+  }
 }

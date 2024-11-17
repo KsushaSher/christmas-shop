@@ -25,11 +25,20 @@
   gap: 8px;
   li {
     list-style: none;
-    padding: 12px 20px;
     cursor: pointer;
+    transition: color 0.3s, background-color 0.3s;
+    border-radius: 12px;
   }
   li a {
+    display: inline-block;
     text-decoration: none;
     color: $color-text-dark;
+    padding: 12px 20px;
+  }
+  li:hover {
+    background-color: #ff46461a;
+    a {
+      color: #ff4646;
+    }
   }
 }
