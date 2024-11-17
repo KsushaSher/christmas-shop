@@ -1,0 +1,56 @@
+@import "../abstract/constants";
+.gifts {
+  display: flex;
+  align-items: center;
+  background-image: url("../assets/bg-garland.png");
+  background-color: $color-primary;
+  border-radius: 20px 20px 0 0;
+  width: auto;
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  padding-bottom: 60px;
+}
+.gifts__content {
+  padding: 60px 0;
+  width: 426px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: auto;
+}
+.gifts-text {
+  margin: 12px 0;
+  color: $color-static-white;
+  @include header_1();
+  text-align: center;
+}
+.gifts__buttons {
+  display: flex;
+  gap: 8px;
+  margin: auto;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+.gifts__content_button {
+  border-radius: 12px;
+  padding: 12px 20px;
+  border: none;
+  color: $color-static-white;
+  background-color: transparent;
+
+  &:first-child {
+    background-color: $color-static-white-20;
+  }
+
+  @include action_small();
+}
+
+.gifts__cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 12px;
+}
