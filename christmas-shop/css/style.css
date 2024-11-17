@@ -1,3 +1,4 @@
+@charset "UTF-8";
 html {
   font-size: 10px;
 }
@@ -90,6 +91,10 @@ h4 {
   list-style: none;
   padding: 12px 20px;
   cursor: pointer;
+}
+.navigation li a {
+  text-decoration: none;
+  color: #181c29;
 }
 
 .hero {
@@ -452,6 +457,165 @@ h4 {
 .vertical-line {
   height: 20px;
   border-left: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.footer__contacts {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 12px;
+  padding-top: 60px;
+}
+
+.contacts_card {
+  background-color: #ecf3f8;
+  border-radius: 20px;
+  padding: 20px;
+  width: calc((100% - 24px) / 3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer__contacts_info {
+  font-family: "Montserrat";
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 152%;
+  letter-spacing: 3.84px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: inherit;
+  margin: 0;
+}
+
+.footer__links {
+  padding: 60px 0;
+}
+
+.ico_santa-claus {
+  background-image: url("../assets/santa-claus.svg");
+  height: 80px;
+  width: 80px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.ico_сhristmas-tree {
+  background-image: url("../assets/christmas-tree.svg");
+  height: 80px;
+  width: 80px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.ico_snake {
+  background-image: url("../assets/snake.svg");
+  height: 80px;
+  width: 80px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer__info {
+  font-family: "Montserrat", Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 148%;
+  color: #181c29;
+  margin: 0;
+}
+
+.footer_caption {
+  color: #181c29;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  padding: 8px;
+}
+
+.social-media-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.gifts {
+  display: flex;
+  align-items: center;
+  background-image: url("../assets/bg-garland.png");
+  background-color: #ff4646;
+  border-radius: 20px 20px 0 0;
+  width: auto;
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  padding-bottom: 60px;
+}
+
+.gifts__content {
+  padding: 60px 0;
+  width: 426px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: auto;
+}
+
+.gifts-text {
+  margin: 12px 0;
+  color: #ffffff;
+  font-family: "Montserrat";
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 5.76px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.gifts__buttons {
+  display: flex;
+  gap: 8px;
+  margin: auto;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+
+.gifts__content_button {
+  border-radius: 12px;
+  padding: 12px 20px;
+  border: none;
+  color: #ffffff;
+  background-color: transparent;
+  font-family: "Montserrat", Verdana, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 130%;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+.gifts__content_button:first-child {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.gifts__cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 12px;
 }
 
 @font-face {
