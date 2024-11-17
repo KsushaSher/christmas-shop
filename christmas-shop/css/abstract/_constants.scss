@@ -31,7 +31,8 @@ $mobile-width: 380px;
   font-size: 24px;
   font-weight: 600;
   line-height: 152%;
-  letter-spacing: 3.84px;
+  // letter-spacing: 3.84px;
+  letter-spacing: 5px;
   text-transform: uppercase;
 }
 @mixin header_3 {

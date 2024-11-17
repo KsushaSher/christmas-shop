@@ -6,15 +6,17 @@
   padding: 60px 0;
   background-image: url("../assets/bg-snow.png");
   background-color: $color-primary;
-  height: 524px;
+  //   height: 648px;
   width: auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
 }
-.about-container {
+.about__wrapper {
   background-color: $color-static-white;
   display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
   border-radius: 20px;
   overflow: hidden;
 }

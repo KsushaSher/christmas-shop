@@ -22,7 +22,7 @@ h2 {
   font-size: 24px;
   font-weight: 600;
   line-height: 152%;
-  letter-spacing: 3.84px;
+  letter-spacing: 5px;
   text-transform: uppercase;
 }
 
@@ -155,16 +155,17 @@ h4 {
   padding: 60px 0;
   background-image: url("../assets/bg-snow.png");
   background-color: #ff4646;
-  height: 524px;
   width: auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
 }
 
-.about-container {
+.about__wrapper {
   background-color: #ffffff;
   display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
   border-radius: 20px;
   overflow: hidden;
 }
@@ -205,6 +206,114 @@ h4 {
   font-size: 16px;
   font-weight: 400;
   line-height: 148%;
+}
+
+.slider {
+  padding: 60px 0;
+  background-image: url("../assets/bg-snow.png");
+  background-color: #ff4646;
+  width: auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.slider__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.slider__title_text {
+  color: #ffffff;
+  text-align: center;
+  margin: 12px 0 0 0;
+}
+
+.slider__row {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+  align-items: center;
+}
+
+.row_text {
+  font-family: "Montserrat";
+  font-size: 80px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.picture_snowman {
+  background-image: url("../assets/snowman.png");
+  height: 200px;
+  width: 200px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+.picture_christmas-trees {
+  background-image: url("../assets/christmas-trees.png");
+  height: 200px;
+  width: 200px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+.picture_christmas-tree-ball {
+  background-image: url("../assets/christmas-tree-ball.png");
+  height: 200px;
+  width: 200px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+.arrows {
+  padding-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.slider__button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 56px;
+  width: 56px;
+  border-radius: 20px;
+  background-color: transparent;
+}
+
+.left-arrow {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.right-arrow {
+  border: 1px solid #ffffff;
+}
+
+.pic-left-arrow {
+  background-image: url("../assets/Vector-left.svg");
+  height: 12px;
+  width: 12.5px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.pic-right-arrow {
+  background-image: url("../assets/Vector-right.svg");
+  height: 12px;
+  width: 12.5px;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 @font-face {
