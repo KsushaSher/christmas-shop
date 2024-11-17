@@ -40,8 +40,13 @@
   border: none;
   color: $color-static-white;
   background-color: transparent;
+  cursor: pointer;
 
   &:first-child {
+    background-color: $color-static-white-20;
+  }
+
+  &:hover {
     background-color: $color-static-white-20;
   }
 
