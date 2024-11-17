@@ -15,6 +15,7 @@ h1 {
   line-height: 150%;
   letter-spacing: 5.76px;
   text-transform: uppercase;
+  margin: 0;
 }
 
 h2 {
@@ -24,6 +25,7 @@ h2 {
   line-height: 152%;
   letter-spacing: 5px;
   text-transform: uppercase;
+  margin: 0;
 }
 
 h3 {
@@ -33,6 +35,7 @@ h3 {
   line-height: 152%;
   letter-spacing: 1.28px;
   text-transform: uppercase;
+  margin: 0;
 }
 
 h4 {
@@ -42,6 +45,7 @@ h4 {
   line-height: 130%;
   letter-spacing: 0.6px;
   text-transform: uppercase;
+  margin: 0;
 }
 
 .wrapper {
@@ -314,6 +318,90 @@ h4 {
   width: 12.5px;
   background-repeat: no-repeat;
   background-size: cover;
+}
+
+.best-gifts {
+  display: flex;
+  padding: 60px 0;
+  background-image: url("../assets/bg-snow.png");
+  background-color: #ff4646;
+  width: auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.best-gifts__title_text {
+  color: #ffffff;
+  text-align: center;
+  margin: 12px 0 0 0;
+}
+
+.cards {
+  padding-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+.card {
+  background-color: #ecf3f8;
+  border-radius: 20px;
+  overflow: hidden;
+  flex-grow: 0;
+  flex-shrink: 0;
+  width: 310px;
+}
+
+.image_gift-for-work {
+  background-image: url("../assets/gift-for-work.png");
+  height: 230px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.image_gift-for-health {
+  background-image: url("../assets/gift-for-health.png");
+  height: 230px;
+  width: 310px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.image_gift-for-harmony {
+  background-image: url("../assets/gift-for-harmony.png");
+  height: 230px;
+  width: 310px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.card-description {
+  height: 112px;
+  padding: 20px 0 0 20px;
+  background-color: #ffffff;
+}
+
+.text-work {
+  margin: 0;
+  color: #4361ff;
+  padding-bottom: 8px;
+}
+
+.text-health {
+  color: #06a44f;
+  padding-bottom: 8px;
+}
+
+.text-harmony {
+  color: #ff43f7;
+  padding-bottom: 8px;
+}
+
+.discription-harmony {
+  word-wrap: break-word;
 }
 
 @font-face {

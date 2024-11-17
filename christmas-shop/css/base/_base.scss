@@ -10,13 +10,17 @@ body {
 }
 h1 {
   @include header_1();
+  margin: 0;
 }
 h2 {
   @include header_2();
+  margin: 0;
 }
 h3 {
   @include header_3();
+  margin: 0;
 }
 h4 {
   @include header_4();
+  margin: 0;
 }
