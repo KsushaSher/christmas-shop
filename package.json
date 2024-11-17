@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "sass": "^1.80.6"
+  },
+  "scripts": {
+    "style": "sass --watch christmas-shop/css/style.scss christmas-shop/css/style.css"
+  }
+}

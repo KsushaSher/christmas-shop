@@ -1,0 +1,41 @@
+@import "../abstract/constants";
+.hero {
+  display: flex;
+  align-items: center;
+  background-image: url("../assets/bg-ball.png"), url("../assets/bg-snow.png");
+  background-color: $color-primary;
+  border-radius: 20px 20px 0 0;
+  height: 524px;
+  width: auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.hero__content {
+  padding: 60px 0;
+  width: 426px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.caption {
+  margin: 0;
+  color: $color-static-white;
+  @include caption();
+  text-align: center;
+}
+.hero-text {
+  color: $color-static-white;
+  @include header_1();
+  text-align: center;
+}
+.hero__content_button {
+  border-radius: 20px;
+  padding: 20px 32px;
+  border: none;
+  color: $color-static-white;
+  background-color: $color-text-dark;
+  @include action_small();
+}
