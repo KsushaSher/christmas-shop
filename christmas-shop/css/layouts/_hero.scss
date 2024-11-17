@@ -27,13 +27,11 @@
   text-align: center;
 }
 .hero-text {
-  margin: 12px 0;
   color: $color-static-white;
   @include header_1();
   text-align: center;
 }
 .hero__content_button {
-  margin-bottom: 12px;
   border-radius: 20px;
   padding: 20px 32px;
   border: none;

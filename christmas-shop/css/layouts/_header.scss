@@ -2,7 +2,6 @@
 
 .header {
   background: $color-static-white;
-  padding: 12px 0;
   @include action_small();
   color: $color-text-dark;
 }
@@ -10,7 +9,6 @@
   display: flex;
   justify-content: space-between;
 }
-
 .logo {
   color: $color-text-dark;
   display: flex;

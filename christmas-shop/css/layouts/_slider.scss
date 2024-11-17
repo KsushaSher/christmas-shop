@@ -6,7 +6,7 @@
   width: auto;
   background-position: center;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: contain;
 }
 .slider__wrapper {
   display: flex;
@@ -19,6 +19,7 @@
   margin: 12px 0 0 0;
 }
 .slider__row {
+  padding-top: 20px;
   display: flex;
   flex-wrap: nowrap;
   gap: 20px;
