@@ -2,11 +2,15 @@
 
 html {
   font-size: 10px;
+  scroll-behavior: smooth;
 }
 body {
   font-family: "Montserrat", Verdana, sans-serif;
   font-size: 1.6rem;
   margin: 0;
+}
+a {
+  text-decoration: none;
 }
 h1 {
   @include header_1();

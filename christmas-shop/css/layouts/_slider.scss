@@ -7,6 +7,7 @@
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
+  overflow: hidden;
 }
 .slider__wrapper {
   display: flex;
@@ -70,6 +71,11 @@
   width: 56px;
   border-radius: 20px;
   background-color: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+  &:hover {
+    background-color: $color-static-white-20;
+  }
 }
 .left-arrow {
   border: 1px solid $color-static-white-40;

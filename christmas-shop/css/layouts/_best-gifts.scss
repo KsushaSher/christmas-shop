@@ -26,6 +26,11 @@
   flex-grow: 0;
   flex-shrink: 0;
   width: 310px;
+  cursor: pointer;
+
+  h3:hover {
+    color: $color-primary;
+  }
 }
 .image_gift-for-work {
   background-image: url("../assets/gift-for-work.png");
