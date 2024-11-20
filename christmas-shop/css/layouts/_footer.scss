@@ -67,11 +67,17 @@
 }
 .footer_caption {
   color: $color-dark;
+  transition: 0.5s;
+  &:hover {
+    color: $color-primary;
+  }
 }
 .icon {
-  width: 24px;
-  height: 24px;
-  padding: 8px;
+  color: $color-dark;
+  transition: 0.5s;
+  &:hover {
+    color: $color-primary;
+  }
 }
 .social-media-icons {
   display: flex;

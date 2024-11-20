@@ -588,12 +588,18 @@ h4 {
 
 .footer_caption {
   color: #181c29;
+  transition: 0.5s;
+}
+.footer_caption:hover {
+  color: #ff4646;
 }
 
 .icon {
-  width: 24px;
-  height: 24px;
-  padding: 8px;
+  color: #181c29;
+  transition: 0.5s;
+}
+.icon:hover {
+  color: #ff4646;
 }
 
 .social-media-icons {
