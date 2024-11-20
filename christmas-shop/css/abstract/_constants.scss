@@ -23,7 +23,7 @@ $mobile-width: 380px;
   font-size: 32px;
   font-weight: 600;
   line-height: 150%;
-  letter-spacing: 6px;
+  letter-spacing: 5.6px;
   text-transform: uppercase;
 }
 @mixin header_2 {
@@ -31,7 +31,7 @@ $mobile-width: 380px;
   font-size: 24px;
   font-weight: 600;
   line-height: 152%;
-  letter-spacing: 3.75px;
+  letter-spacing: 3.84px;
   text-transform: uppercase;
 }
 @mixin header_3 {
@@ -39,13 +39,13 @@ $mobile-width: 380px;
   font-size: 16px;
   font-weight: 600;
   line-height: 152%;
-  letter-spacing: 1.4px;
+  letter-spacing: 1.28px;
   text-transform: uppercase;
 }
 @mixin header_4 {
   font-family: "Montserrat";
   font-size: 12px;
-  font-weight: 400;
+  font-weight: 600;
   line-height: 130%;
   letter-spacing: 0.6px;
   text-transform: uppercase;
@@ -67,9 +67,9 @@ $mobile-width: 380px;
 @mixin action_small {
   font-family: "Montserrat", Verdana, sans-serif;
   font-size: 12px;
-  font-weight: 400;
+  font-weight: 600;
   line-height: 130%;
-  letter-spacing: 0.75px;
+  letter-spacing: 0.6px;
   text-transform: uppercase;
 }
 @mixin caption {
