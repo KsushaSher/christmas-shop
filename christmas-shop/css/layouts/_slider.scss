@@ -3,7 +3,8 @@
   padding: 60px 0;
   background-image: url("../assets/bg-snow.png");
   background-color: $color-primary;
-  width: auto;
+  max-width: 1440px;
+  margin: 0 auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -71,29 +72,18 @@
   width: 56px;
   border-radius: 20px;
   background-color: transparent;
-  cursor: pointer;
-  transition: 0.3s;
-  &:hover {
-    background-color: $color-static-white-20;
-  }
 }
 .left-arrow {
   border: 1px solid $color-static-white-40;
+  color: $color-static-white-40;
 }
 .right-arrow {
+  color: $color-static-white;
   border: 1px solid $color-static-white;
-}
-.pic-left-arrow {
-  background-image: url("../assets/Vector-left.svg");
-  height: 12px;
-  width: 12.5px;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-.pic-right-arrow {
-  background-image: url("../assets/Vector-right.svg");
-  height: 12px;
-  width: 12.5px;
-  background-repeat: no-repeat;
-  background-size: cover;
+  cursor: pointer;
+  transition: 0.5s;
+  &:hover {
+    background-color: $color-static-white;
+    color: $color-primary;
+  }
 }

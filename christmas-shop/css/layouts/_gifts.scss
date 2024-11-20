@@ -5,14 +5,21 @@
   background-image: url("../assets/bg-garland.png");
   background-color: $color-primary;
   border-radius: 20px;
-  width: auto;
+  max-width: 1440px;
+  margin: 0 auto;
   background-position: top center;
   background-repeat: no-repeat;
   background-size: contain;
   padding-bottom: 60px;
 }
+.nav_gifts {
+  color: #ff4646;
+  padding: 12px 20px;
+  display: inline-block;
+  cursor: default;
+}
 .gifts__content {
-  padding: 60px 0;
+  padding-top: 60px;
   width: 426px;
   display: flex;
   flex-direction: column;
@@ -22,9 +29,8 @@
   margin: auto;
 }
 .gifts-text {
-  margin: 12px 0;
-  color: $color-static-white;
   @include header_1();
+  color: $color-static-white;
   text-align: center;
 }
 .gifts__buttons {
@@ -32,25 +38,24 @@
   gap: 8px;
   margin: auto;
   justify-content: center;
-  padding-bottom: 20px;
+  padding: 20px 0;
 }
 .gifts__content_button {
+  @include action_small();
   border-radius: 12px;
   padding: 12px 20px;
   border: none;
   color: $color-static-white;
   background-color: transparent;
   cursor: pointer;
-
+  transition: 0.5s;
   &:first-child {
     background-color: $color-static-white-20;
+    cursor: default;
   }
-
   &:hover {
     background-color: $color-static-white-20;
   }
-
-  @include action_small();
 }
 
 .gifts__cards {
