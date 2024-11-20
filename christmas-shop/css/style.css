@@ -17,9 +17,9 @@ a {
 h1 {
   font-family: "Montserrat";
   font-size: 32px;
-  font-weight: 400;
+  font-weight: 600;
   line-height: 150%;
-  letter-spacing: 5.76px;
+  letter-spacing: 5.6px;
   text-transform: uppercase;
   margin: 0;
 }
@@ -29,7 +29,7 @@ h2 {
   font-size: 24px;
   font-weight: 600;
   line-height: 152%;
-  letter-spacing: 1px;
+  letter-spacing: 3.84px;
   text-transform: uppercase;
   margin: 0;
 }
@@ -63,7 +63,7 @@ h4 {
   background: #ffffff;
   font-family: "Montserrat", Verdana, sans-serif;
   font-size: 12px;
-  font-weight: 400;
+  font-weight: 600;
   line-height: 130%;
   letter-spacing: 0.6px;
   text-transform: uppercase;
@@ -96,6 +96,7 @@ h4 {
   cursor: pointer;
   transition: color 0.3s, background-color 0.3s;
   border-radius: 12px;
+  transition: 0.5s;
 }
 .navigation li a {
   display: inline-block;
@@ -117,7 +118,8 @@ h4 {
   background-color: #ff4646;
   border-radius: 20px 20px 0 0;
   height: 524px;
-  width: auto;
+  max-width: 1440px;
+  margin: 0 auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -148,9 +150,9 @@ h4 {
   color: #ffffff;
   font-family: "Montserrat";
   font-size: 32px;
-  font-weight: 400;
+  font-weight: 600;
   line-height: 150%;
-  letter-spacing: 5.76px;
+  letter-spacing: 5.6px;
   text-transform: uppercase;
   text-align: center;
 }
@@ -164,11 +166,11 @@ h4 {
   background-color: #181c29;
   font-family: "Montserrat", Verdana, sans-serif;
   font-size: 12px;
-  font-weight: 400;
+  font-weight: 600;
   line-height: 130%;
   letter-spacing: 0.6px;
   text-transform: uppercase;
-  transition: 0.3s;
+  transition: 0.5s;
 }
 .hero__content_button:hover {
   background-color: #ffffff;
@@ -181,7 +183,8 @@ h4 {
   padding: 60px 0;
   background-image: url("../assets/bg-snow.png");
   background-color: #ff4646;
-  width: auto;
+  max-width: 1440px;
+  margin: 0 auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -214,6 +217,7 @@ h4 {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  border-radius: 20px;
 }
 
 .red-caption {
@@ -238,7 +242,8 @@ h4 {
   padding: 60px 0;
   background-image: url("../assets/bg-snow.png");
   background-color: #ff4646;
-  width: auto;
+  max-width: 1440px;
+  margin: 0 auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -318,35 +323,22 @@ h4 {
   width: 56px;
   border-radius: 20px;
   background-color: transparent;
-  cursor: pointer;
-  transition: 0.3s;
-}
-.slider__button:hover {
-  background-color: rgba(255, 255, 255, 0.2);
 }
 
 .left-arrow {
   border: 1px solid rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.4);
 }
 
 .right-arrow {
+  color: #ffffff;
   border: 1px solid #ffffff;
+  cursor: pointer;
+  transition: 0.5s;
 }
-
-.pic-left-arrow {
-  background-image: url("../assets/Vector-left.svg");
-  height: 12px;
-  width: 12.5px;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-
-.pic-right-arrow {
-  background-image: url("../assets/Vector-right.svg");
-  height: 12px;
-  width: 12.5px;
-  background-repeat: no-repeat;
-  background-size: cover;
+.right-arrow:hover {
+  background-color: #ffffff;
+  color: #ff4646;
 }
 
 .best-gifts {
@@ -354,7 +346,8 @@ h4 {
   padding: 60px 0;
   background-image: url("../assets/bg-snow.png");
   background-color: #ff4646;
-  width: auto;
+  max-width: 1440px;
+  margin: 0 auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -379,10 +372,11 @@ h4 {
   flex-grow: 0;
   flex-shrink: 0;
   width: 310px;
-  cursor: pointer;
+  transition: 0.5s;
 }
-.card h3:hover {
+.card:hover {
   color: #ff4646;
+  cursor: pointer;
 }
 
 .image_gift-for-work {
@@ -410,9 +404,11 @@ h4 {
 }
 
 .card-description {
+  box-sizing: border-box;
   height: 112px;
-  padding: 20px 0 0 20px;
+  padding: 20px;
   background-color: #ffffff;
+  border-radius: 20px;
 }
 
 .text-work {
@@ -437,10 +433,16 @@ h4 {
   background-color: #ff4646;
   border-radius: 0 0 20px 20px;
   height: 668px;
-  width: auto;
+  max-width: 1440px;
+  margin: 0 auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover, contain;
+}
+
+.cta_wrapper {
+  box-sizing: border-box;
+  padding: 60px;
 }
 
 .cta__content {
@@ -465,6 +467,7 @@ h4 {
   display: flex;
   flex-direction: row;
   align-items: center;
+  margin-top: 8px;
   padding: 8px 12px 12px 12px;
 }
 
@@ -496,6 +499,7 @@ h4 {
 }
 
 .contacts_card {
+  color: inherit;
   background-color: #ecf3f8;
   border-radius: 20px;
   padding: 20px;
@@ -505,18 +509,37 @@ h4 {
   justify-content: center;
   align-items: center;
   gap: 12px;
+  transition: 0.5s;
+}
+.contacts_card:hover {
+  color: #ff4646;
 }
 
-.footer__contacts_info {
+.contacts_сhristmas-tree {
   font-family: "Montserrat";
   font-size: 24px;
   font-weight: 600;
   line-height: 152%;
   letter-spacing: 3.84px;
   text-transform: uppercase;
-  text-decoration: none;
-  color: inherit;
-  margin: 0;
+}
+
+.tel_santa-claus {
+  font-family: "Montserrat";
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 152%;
+  letter-spacing: 3.84px;
+  text-transform: uppercase;
+}
+
+.contacts_ico_snake {
+  font-family: "Montserrat";
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 152%;
+  letter-spacing: 3.84px;
+  text-transform: uppercase;
 }
 
 .footer__links {
@@ -584,15 +607,23 @@ h4 {
   background-image: url("../assets/bg-garland.png");
   background-color: #ff4646;
   border-radius: 20px;
-  width: auto;
+  max-width: 1440px;
+  margin: 0 auto;
   background-position: top center;
   background-repeat: no-repeat;
   background-size: contain;
   padding-bottom: 60px;
 }
 
+.nav_gifts {
+  color: #ff4646;
+  padding: 12px 20px;
+  display: inline-block;
+  cursor: default;
+}
+
 .gifts__content {
-  padding: 60px 0;
+  padding-top: 60px;
   width: 426px;
   display: flex;
   flex-direction: column;
@@ -603,14 +634,13 @@ h4 {
 }
 
 .gifts-text {
-  margin: 12px 0;
-  color: #ffffff;
   font-family: "Montserrat";
   font-size: 32px;
-  font-weight: 400;
+  font-weight: 600;
   line-height: 150%;
-  letter-spacing: 5.76px;
+  letter-spacing: 5.6px;
   text-transform: uppercase;
+  color: #ffffff;
   text-align: center;
 }
 
@@ -619,25 +649,27 @@ h4 {
   gap: 8px;
   margin: auto;
   justify-content: center;
-  padding-bottom: 20px;
+  padding: 20px 0;
 }
 
 .gifts__content_button {
+  font-family: "Montserrat", Verdana, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 130%;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
   border-radius: 12px;
   padding: 12px 20px;
   border: none;
   color: #ffffff;
   background-color: transparent;
   cursor: pointer;
-  font-family: "Montserrat", Verdana, sans-serif;
-  font-size: 12px;
-  font-weight: 400;
-  line-height: 130%;
-  letter-spacing: 0.6px;
-  text-transform: uppercase;
+  transition: 0.5s;
 }
 .gifts__content_button:first-child {
   background-color: rgba(255, 255, 255, 0.2);
+  cursor: default;
 }
 .gifts__content_button:hover {
   background-color: rgba(255, 255, 255, 0.2);
@@ -652,21 +684,13 @@ h4 {
 
 @font-face {
   font-family: "Montserrat";
-  src: url("../fonts/Montserrat/static/Montserrat-Regular.ttf") format("opentype");
-  font-weight: normal;
+  src: url("../fonts/Montserrat/Montserrat-VariableFont_wght.ttf") format("opentype");
   font-style: normal;
 }
 @font-face {
   font-family: "Montserrat";
-  src: url("../fonts/Montserrat/static/Montserrat-Italic.ttf") format("opentype");
-  font-weight: normal;
+  src: url("../fonts/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("opentype");
   font-style: italic;
-}
-@font-face {
-  font-family: "Montserrat";
-  src: url("../fonts/Montserrat/static/Montserrat-Bold.ttf") format("opentype");
-  font-weight: bold;
-  font-style: normal;
 }
 @font-face {
   font-family: "Allura";

@@ -4,7 +4,8 @@
   padding: 60px 0;
   background-image: url("../assets/bg-snow.png");
   background-color: $color-primary;
-  width: auto;
+  max-width: 1440px;
+  margin: 0 auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -26,16 +27,15 @@
   flex-grow: 0;
   flex-shrink: 0;
   width: 310px;
-  cursor: pointer;
-
-  h3:hover {
+  transition: 0.5s;
+  &:hover {
     color: $color-primary;
+    cursor: pointer;
   }
 }
 .image_gift-for-work {
   background-image: url("../assets/gift-for-work.png");
   height: 230px;
-  //   width: 310px;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -43,7 +43,6 @@
 .image_gift-for-health {
   background-image: url("../assets/gift-for-health.png");
   height: 230px;
-  //   width: 310px;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -51,15 +50,16 @@
 .image_gift-for-harmony {
   background-image: url("../assets/gift-for-harmony.png");
   height: 230px;
-  //   width: 310px;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
 }
 .card-description {
+  box-sizing: border-box;
   height: 112px;
-  padding: 20px 0 0 20px;
+  padding: 20px;
   background-color: $color-static-white;
+  border-radius: 20px;
 }
 .text-work {
   margin: 0;

@@ -6,6 +6,7 @@
   padding-top: 60px;
 }
 .contacts_card {
+  color: inherit;
   background-color: $color-content-background;
   border-radius: 20px;
   padding: 20px;
@@ -15,12 +16,19 @@
   justify-content: center;
   align-items: center;
   gap: 12px;
+  transition: 0.5s;
+  &:hover {
+    color: $color-primary;
+  }
 }
-.footer__contacts_info {
+.contacts_сhristmas-tree {
   @include action_large();
-  text-decoration: none;
-  color: inherit;
-  margin: 0;
+}
+.tel_santa-claus {
+  @include action_large();
+}
+.contacts_ico_snake {
+  @include action_large();
 }
 .footer__links {
   padding: 60px 0;

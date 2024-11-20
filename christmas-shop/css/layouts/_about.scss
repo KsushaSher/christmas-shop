@@ -6,7 +6,8 @@
   padding: 60px 0;
   background-image: url("../assets/bg-snow.png");
   background-color: $color-primary;
-  width: auto;
+  max-width: 1440px;
+  margin: 0 auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -36,6 +37,7 @@
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  border-radius: 20px;
 }
 
 .red-caption {
