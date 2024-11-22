@@ -607,6 +607,14 @@ h4 {
   gap: 12px;
 }
 
+.social-media-icon {
+  height: 40px;
+}
+
+.footer_link {
+  margin: 0;
+}
+
 .gifts {
   display: flex;
   align-items: center;
