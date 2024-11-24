@@ -1,31 +1,40 @@
 @import "../abstract/constants";
 .slider {
+  // display: flex;
+  // justify-content: center;
+  margin: 0 auto;
   padding: 60px 0;
+  max-width: 1440px;
   background-image: url("../assets/bg-snow.png");
   background-color: $color-primary;
-  max-width: 1440px;
-  margin: 0 auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
   overflow: hidden;
 }
 .slider__wrapper {
+  text-align: center;
   display: flex;
+  justify-content: flex-start;
   flex-direction: column;
   gap: 20px;
+  margin: 0 auto;
+  @include media-tablet {
+    margin: 0 8px;
+  }
 }
+
 .slider__title_text {
   color: $color-static-white;
   text-align: center;
   margin: 12px 0 0 0;
 }
 .slider__row {
-  padding-top: 20px;
   display: flex;
   flex-wrap: nowrap;
-  gap: 20px;
   align-items: center;
+  gap: 20px;
+  padding-top: 20px;
 }
 .row_text {
   @include slider_text();
@@ -39,6 +48,7 @@
   background-size: cover;
   border-radius: 20px;
   flex-shrink: 0;
+  // overflow: hidden;
 }
 .picture_christmas-trees {
   background-image: url("../assets/christmas-trees.png");
@@ -48,6 +58,7 @@
   background-size: cover;
   border-radius: 20px;
   flex-shrink: 0;
+  // overflow: hidden;
 }
 .picture_christmas-tree-ball {
   background-image: url("../assets/christmas-tree-ball.png");
@@ -57,12 +68,14 @@
   background-size: cover;
   border-radius: 20px;
   flex-shrink: 0;
+  // overflow: hidden;
 }
 .arrows {
   padding-top: 20px;
   display: flex;
   justify-content: flex-end;
   gap: 20px;
+  width: 100%;
 }
 .slider__button {
   display: flex;

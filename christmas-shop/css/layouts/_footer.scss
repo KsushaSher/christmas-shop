@@ -1,9 +1,19 @@
+.footer {
+  display: flex;
+  justify-content: center;
+}
+.footer_wrapper {
+  width: 100%;
+}
 .footer__contacts {
   display: flex;
   flex-direction: row;
   justify-content: center;
   gap: 12px;
   padding-top: 60px;
+  @include media-tablet {
+    flex-wrap: wrap;
+  }
 }
 .contacts_card {
   color: inherit;
@@ -19,6 +29,9 @@
   transition: 0.5s;
   &:hover {
     color: $color-primary;
+  }
+  @include media-tablet {
+    width: 100%;
   }
 }
 .contacts_сhristmas-tree {
