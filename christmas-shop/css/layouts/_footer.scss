@@ -1,9 +1,19 @@
+.footer {
+  display: flex;
+  justify-content: center;
+}
+.footer_wrapper {
+  width: 100%;
+}
 .footer__contacts {
   display: flex;
   flex-direction: row;
   justify-content: center;
   gap: 12px;
   padding-top: 60px;
+  @include media-tablet {
+    flex-wrap: wrap;
+  }
 }
 .contacts_card {
   color: inherit;
@@ -17,8 +27,13 @@
   align-items: center;
   gap: 12px;
   transition: 0.5s;
-  &:hover {
-    color: $color-primary;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      color: $color-primary;
+    }
+  }
+  @include media-tablet {
+    width: 100%;
   }
 }
 .contacts_сhristmas-tree {
@@ -68,18 +83,28 @@
 .footer_caption {
   color: $color-dark;
   transition: 0.5s;
-  &:hover {
-    color: $color-primary;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      color: $color-primary;
+    }
   }
 }
 .icon {
   color: $color-dark;
   transition: 0.5s;
-  &:hover {
-    color: $color-primary;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      color: $color-primary;
+    }
   }
 }
 .social-media-icons {
   display: flex;
   gap: 12px;
+}
+.social-media-icon {
+  height: 40px;
+}
+.footer_link {
+  margin: 0;
 }

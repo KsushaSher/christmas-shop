@@ -1,4 +1,5 @@
 @import "../abstract/constants";
+
 .hero {
   display: flex;
   align-items: center;
@@ -11,10 +12,13 @@
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  @include media-mobile {
+    height: 572px;
+  }
 }
 .hero__content {
   padding: 60px 0;
-  width: 426px;
+  max-width: 426px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -31,6 +35,8 @@
   color: $color-static-white;
   @include header_1();
   text-align: center;
+  @include media-mobile {
+  }
 }
 .hero__content_button {
   border-radius: 20px;
@@ -41,8 +47,10 @@
   background-color: $color-text-dark;
   @include action_small();
   transition: 0.5s;
-  &:hover {
-    background-color: $color-static-white;
-    color: $color-text-dark;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      background-color: $color-static-white;
+      color: $color-text-dark;
+    }
   }
 }
