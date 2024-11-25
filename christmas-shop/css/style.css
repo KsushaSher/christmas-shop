@@ -95,6 +95,11 @@ h4 {
   padding-left: 20px;
   color: #181c29;
 }
+@media (max-width: 1439px) {
+  .logo {
+    padding-left: 28px;
+  }
+}
 
 .navigation {
   color: #181c29;
@@ -162,10 +167,6 @@ h4 {
   }
 }
 
-.hero_wrapper {
-  margin: 0 auto;
-}
-
 .hero {
   display: flex;
   align-items: center;
@@ -178,6 +179,11 @@ h4 {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+}
+@media (max-width: 767px) {
+  .hero {
+    height: 572px;
+  }
 }
 
 .hero__content {
@@ -241,6 +247,7 @@ h4 {
   padding: 60px 0;
   background-image: url("../assets/bg-snow.png");
   background-color: #ff4646;
+  background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -367,6 +374,7 @@ h4 {
   font-size: 80px;
   font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: 0.3px;
   color: #ffffff;
 }
 
@@ -530,8 +538,8 @@ h4 {
   display: flex;
   justify-content: center;
   max-width: 1440px;
-  height: 668px;
   margin: 0 auto;
+  padding: 60px 0;
   border-radius: 0 0 20px 20px;
   background-image: url("../assets/bg-snow.png"), url("../assets/bg-forest.png");
   background-color: #ff4646;
@@ -540,9 +548,14 @@ h4 {
   background-size: cover;
 }
 
+.cta_wrapper {
+  display: flex;
+  align-items: center;
+  padding: 60px 0;
+}
+
 .cta__content {
   max-width: 426px;
-  height: 428px;
   padding: 60px 0;
   display: flex;
   flex-direction: column;
