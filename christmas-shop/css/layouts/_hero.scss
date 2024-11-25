@@ -47,8 +47,10 @@
   background-color: $color-text-dark;
   @include action_small();
   transition: 0.5s;
-  &:hover {
-    background-color: $color-static-white;
-    color: $color-text-dark;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      background-color: $color-static-white;
+      color: $color-text-dark;
+    }
   }
 }

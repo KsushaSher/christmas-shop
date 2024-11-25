@@ -60,8 +60,10 @@
     background-color: $color-static-white-20;
     cursor: default;
   }
-  &:hover {
-    background-color: $color-static-white-20;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      background-color: $color-static-white-20;
+    }
   }
   @include media-mobile {
     padding: 12px 8px;

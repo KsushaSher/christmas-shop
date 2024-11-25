@@ -30,9 +30,11 @@
   flex-shrink: 0;
   width: 310px;
   transition: 0.5s;
-  &:hover {
-    color: $color-primary;
-    cursor: pointer;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      color: $color-primary;
+      cursor: pointer;
+    }
   }
 }
 .image_gift-for-work {

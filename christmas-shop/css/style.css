@@ -226,9 +226,11 @@ h4 {
   text-transform: uppercase;
   transition: 0.5s;
 }
-.hero__content_button:hover {
-  background-color: #ffffff;
-  color: #181c29;
+@media (hover: hover) and (pointer: fine) {
+  .hero__content_button:hover {
+    background-color: #ffffff;
+    color: #181c29;
+  }
 }
 
 .about {
@@ -427,9 +429,11 @@ h4 {
   cursor: pointer;
   transition: 0.5s;
 }
-.right-arrow:hover {
-  background-color: #ffffff;
-  color: #ff4646;
+@media (hover: hover) and (pointer: fine) {
+  .right-arrow:hover {
+    background-color: #ffffff;
+    color: #ff4646;
+  }
 }
 
 .best-gifts {
@@ -467,9 +471,11 @@ h4 {
   width: 310px;
   transition: 0.5s;
 }
-.card:hover {
-  color: #ff4646;
-  cursor: pointer;
+@media (hover: hover) and (pointer: fine) {
+  .card:hover {
+    color: #ff4646;
+    cursor: pointer;
+  }
 }
 
 .image_gift-for-work {
@@ -614,8 +620,10 @@ h4 {
   gap: 12px;
   transition: 0.5s;
 }
-.contacts_card:hover {
-  color: #ff4646;
+@media (hover: hover) and (pointer: fine) {
+  .contacts_card:hover {
+    color: #ff4646;
+  }
 }
 @media (max-width: 1439px) {
   .contacts_card {
@@ -698,16 +706,20 @@ h4 {
   color: #181c29;
   transition: 0.5s;
 }
-.footer_caption:hover {
-  color: #ff4646;
+@media (hover: hover) and (pointer: fine) {
+  .footer_caption:hover {
+    color: #ff4646;
+  }
 }
 
 .icon {
   color: #181c29;
   transition: 0.5s;
 }
-.icon:hover {
-  color: #ff4646;
+@media (hover: hover) and (pointer: fine) {
+  .icon:hover {
+    color: #ff4646;
+  }
 }
 
 .social-media-icons {
@@ -803,8 +815,10 @@ h4 {
   background-color: rgba(255, 255, 255, 0.2);
   cursor: default;
 }
-.gifts__content_button:hover {
-  background-color: rgba(255, 255, 255, 0.2);
+@media (hover: hover) and (pointer: fine) {
+  .gifts__content_button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
 }
 @media (max-width: 767px) {
   .gifts__content_button {

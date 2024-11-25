@@ -95,8 +95,10 @@
   border: 1px solid $color-static-white;
   cursor: pointer;
   transition: 0.5s;
-  &:hover {
-    background-color: $color-static-white;
-    color: $color-primary;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      background-color: $color-static-white;
+      color: $color-primary;
+    }
   }
 }
