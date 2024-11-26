@@ -127,7 +127,7 @@ h4 {
 .navigation li:hover a {
   color: #ff4646;
 }
-@media (max-width: 1439px) {
+@media (max-width: 768px) {
   .navigation {
     display: none;
   }
@@ -136,7 +136,7 @@ h4 {
 .burger {
   display: none;
 }
-@media (max-width: 1439px) {
+@media (max-width: 768px) {
   .burger {
     display: block;
     box-sizing: border-box;
