@@ -26,7 +26,6 @@
     padding-left: 28px;
   }
 }
-
 .navigation {
   color: $color-text-dark;
   display: flex;
@@ -52,13 +51,16 @@
       color: #ff4646;
     }
   }
-  @include media-tablet {
+
+  @media (max-width: 768px) {
+    // @include media-tablet {
     display: none;
   }
 }
 .burger {
   display: none;
-  @include media-tablet {
+  @media (max-width: 768px) {
+    // @include media-tablet {
     display: block;
     box-sizing: border-box;
     position: relative;
