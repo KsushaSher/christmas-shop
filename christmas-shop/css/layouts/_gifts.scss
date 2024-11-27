@@ -47,7 +47,7 @@
     gap: 0px;
   }
 }
-.gifts__content_button {
+.content_button {
   @include action_small();
   border-radius: 12px;
   padding: 12px 20px;
@@ -56,17 +56,17 @@
   background-color: transparent;
   cursor: pointer;
   transition: 0.5s;
-  &:first-child {
-    background-color: $color-static-white-20;
-    cursor: default;
+  @include media-mobile {
+    padding: 12px 8px;
   }
+}
+.button-selected {
+  background-color: $color-static-white-20;
+  cursor: default;
   @media (hover: hover) and (pointer: fine) {
     &:hover {
       background-color: $color-static-white-20;
     }
-  }
-  @include media-mobile {
-    padding: 12px 8px;
   }
 }
 .gifts__cards {
