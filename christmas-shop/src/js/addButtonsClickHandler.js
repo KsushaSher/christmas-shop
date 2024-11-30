@@ -1,3 +1,7 @@
+import { data } from "./data";
+import { generateCard } from "./generateCard";
+import { renderCards } from "./renderCards";
+
 export const addButtonsClickHandler = () => {
   document.querySelector(".gifts__buttons").addEventListener("click", (e) => {
     if (e.target.classList.contains("content_button")) {
@@ -22,30 +26,13 @@ const selectClickedButton = (clickedButton) => {
   clickedButton.classList.add("button-selected");
 };
 const showAllCards = () => {
-  // let cards = document.querySelectorAll(".gifts__cards .card");
-  // cards.forEach((card) => {
-  //   card.classList.remove("hidden");
-  // });
-  generateCards(data).forEach((card) => {
-    cardsWrapper.append(card.generateCard());
-  });
+  renderCards(data);
 };
 const filterCardBySelectedButton = (selectedButton) => {
-  let cards = document.querySelectorAll(".gifts__cards .card");
-  cards.forEach((card) => {
-    card.classList.add("hidden");
-    let text = card.querySelector(".description-text").innerText.toUpperCase();
-    console.log(text);
-    if (text === selectedButton.toUpperCase()) {
-      card.classList.remove("hidden");
-    }
-  });
-
-  /* 
-   const filteredArray = data.filter(byWork)
-    generateCards(filteredArray).forEach((card) => {
-    cardsWrapper.append(card.generateCard());
-  });
-  */
+  const filteredArray = data.filter(
+    (item) => item.category.toUpperCase() === selectedButton.toUpperCase()
+  );
+  console.log("filteredArray");
+  renderCards(filteredArray);
 };
 addButtonsClickHandler();
