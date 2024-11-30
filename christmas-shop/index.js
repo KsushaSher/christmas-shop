@@ -1,6 +1,4 @@
 window.onload = function () {
-  console.log("h");
-
   addButtonsClickHandler();
 };
 
@@ -18,7 +16,6 @@ const addButtonsClickHandler = () => {
     }
   });
 };
-
 const removeSelectedButtons = () => {
   let buttons = document.querySelectorAll(".gifts__buttons .content_button");
   buttons.forEach((button) => {
