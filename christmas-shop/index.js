@@ -10,7 +10,7 @@ const addButtonsClickHandler = () => {
       let clickedButton = e.target;
       removeSelectedButtons();
       selectClickedButton(clickedButton);
-      if (clickedButton.innerText === "All") {
+      if (clickedButton.innerText === "ALL") {
         showAllCards();
       } else {
         filterCardBySelectedButton(clickedButton.innerText);
@@ -21,7 +21,6 @@ const addButtonsClickHandler = () => {
 
 const removeSelectedButtons = () => {
   let buttons = document.querySelectorAll(".gifts__buttons .content_button");
-  //   console.log(buttons);
   buttons.forEach((button) => {
     button.classList.remove("button-selected");
   });
@@ -29,15 +28,18 @@ const removeSelectedButtons = () => {
 const selectClickedButton = (clickedButton) => {
   clickedButton.classList.add("button-selected");
 };
-
-const showAllCards = () => {};
+const showAllCards = () => {
+  let cards = document.querySelectorAll(".gifts__cards .card");
+  cards.forEach((card) => {
+    card.classList.remove("hidden");
+  });
+};
 const filterCardBySelectedButton = (selectedButton) => {
   let cards = document.querySelectorAll(".gifts__cards .card");
   let selectedButtonShort = selectedButton.slice(4).toLowerCase();
   cards.forEach((card) => {
     card.classList.add("hidden");
     if (card.classList.contains(selectedButtonShort)) {
-      console.log("e");
       card.classList.remove("hidden");
     }
   });
