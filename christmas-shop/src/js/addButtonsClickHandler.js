@@ -29,10 +29,11 @@ const showAllCards = () => {
 };
 const filterCardBySelectedButton = (selectedButton) => {
   let cards = document.querySelectorAll(".gifts__cards .card");
-  let selectedButtonShort = selectedButton.slice(4).toLowerCase();
   cards.forEach((card) => {
     card.classList.add("hidden");
-    if (card.classList.contains(selectedButtonShort)) {
+    let text = card.querySelector(".description-text").innerText.toUpperCase();
+    console.log(text);
+    if (text === selectedButton.toUpperCase()) {
       card.classList.remove("hidden");
     }
   });

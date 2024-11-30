@@ -6,4 +6,5 @@ module.exports = {
     filename: "main.js",
     path: path.resolve(__dirname, "christmas-shop/dist"),
   },
+  devtool: "source-map",
 };
