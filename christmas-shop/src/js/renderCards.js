@@ -1,23 +1,24 @@
 import { data } from "./data.js";
-import { Card } from "./Card.js";
+import { generateCard } from "./generateCard.js";
 
 export const renderCards = () => {
-  if (data) {
+  if (Array.isArray(data) && data.length > 0) {
     renderCardsToDom();
   }
 };
 
 const renderCardsToDom = () => {
-  let cardsWrapper = document.querySelector(".gifts__cards");
-  cardsWrapper.innerHTML = "";
+  let cardsWrapper = getCardWrapper();
+  const cards = data.map(generateCard);
+  cards.forEach((card) => {
+    cardsWrapper.append(card);
+  });
+};
+
+const getCardWrapper = () => {
+  const cardContainer = document.querySelector(".gifts__cards");
+  cardContainer.innerHTML = "";
+  return cardContainer;
 };
 
 renderCards();
-
-const generateCards = (data) => {
-  let cards = [];
-  data.forEach((card) => {
-    cards.push(new Card(card));
-  });
-  return cards;
-};

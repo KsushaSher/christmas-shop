@@ -2,7 +2,7 @@ export const addButtonsClickHandler = () => {
   document.querySelector(".gifts__buttons").addEventListener("click", (e) => {
     if (e.target.classList.contains("content_button")) {
       let clickedButton = e.target;
-      removeSelectedButtons();
+      removeClassSelectedButton();
       selectClickedButton(clickedButton);
       if (clickedButton.innerText === "ALL") {
         showAllCards();
@@ -12,7 +12,7 @@ export const addButtonsClickHandler = () => {
     }
   });
 };
-const removeSelectedButtons = () => {
+const removeClassSelectedButton = () => {
   let buttons = document.querySelectorAll(".gifts__buttons .content_button");
   buttons.forEach((button) => {
     button.classList.remove("button-selected");
@@ -22,9 +22,12 @@ const selectClickedButton = (clickedButton) => {
   clickedButton.classList.add("button-selected");
 };
 const showAllCards = () => {
-  let cards = document.querySelectorAll(".gifts__cards .card");
-  cards.forEach((card) => {
-    card.classList.remove("hidden");
+  // let cards = document.querySelectorAll(".gifts__cards .card");
+  // cards.forEach((card) => {
+  //   card.classList.remove("hidden");
+  // });
+  generateCards(data).forEach((card) => {
+    cardsWrapper.append(card.generateCard());
   });
 };
 const filterCardBySelectedButton = (selectedButton) => {
@@ -37,5 +40,12 @@ const filterCardBySelectedButton = (selectedButton) => {
       card.classList.remove("hidden");
     }
   });
+
+  /* 
+   const filteredArray = data.filter(byWork)
+    generateCards(filteredArray).forEach((card) => {
+    cardsWrapper.append(card.generateCard());
+  });
+  */
 };
 addButtonsClickHandler();
