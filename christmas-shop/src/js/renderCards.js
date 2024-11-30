@@ -1,13 +1,13 @@
-import { data } from "./data.js";
+// import { data } from "./data.js";
 import { generateCard } from "./generateCard.js";
 
-export const renderCards = () => {
+export const renderCards = (data) => {
   if (Array.isArray(data) && data.length > 0) {
-    renderCardsToDom();
+    renderCardsToDom(data);
   }
 };
 
-const renderCardsToDom = () => {
+const renderCardsToDom = (data) => {
   let cardsWrapper = getCardWrapper();
   const cards = data.map(generateCard);
   cards.forEach((card) => {
