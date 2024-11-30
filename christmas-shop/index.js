@@ -10,6 +10,11 @@ const addButtonsClickHandler = () => {
       let clickedButton = e.target;
       removeSelectedButtons();
       selectClickedButton(clickedButton);
+      if (clickedButton.innerText === "All") {
+        showAllCards();
+      } else {
+        filterCardBySelectedButton(clickedButton.innerText);
+      }
     }
   });
 };
@@ -23,4 +28,17 @@ const removeSelectedButtons = () => {
 };
 const selectClickedButton = (clickedButton) => {
   clickedButton.classList.add("button-selected");
+};
+
+const showAllCards = () => {};
+const filterCardBySelectedButton = (selectedButton) => {
+  let cards = document.querySelectorAll(".gifts__cards .card");
+  let selectedButtonShort = selectedButton.slice(4).toLowerCase();
+  cards.forEach((card) => {
+    card.classList.add("hidden");
+    if (card.classList.contains(selectedButtonShort)) {
+      console.log("e");
+      card.classList.remove("hidden");
+    }
+  });
 };
