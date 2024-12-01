@@ -1,4 +1,4 @@
-import { generateCard } from "./generateCard.js";
+import { generateCard } from "./card/generateCard.js";
 
 export const renderCards = (data, random = false) => {
   if (Array.isArray(data) && data.length > 0) {

@@ -1,5 +1,4 @@
 import { data } from "./data";
-import { generateCard } from "./generateCard";
 import { renderCards } from "./renderCards";
 
 export const addButtonsClickHandler = () => {
