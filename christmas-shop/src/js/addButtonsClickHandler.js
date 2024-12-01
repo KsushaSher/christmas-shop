@@ -2,7 +2,7 @@ import { data } from "./data";
 import { renderCards } from "./renderCards";
 
 export const addButtonsClickHandler = () => {
-  document.querySelector(".gifts__buttons").addEventListener("click", (e) => {
+  document.querySelector(".gifts__buttons")?.addEventListener("click", (e) => {
     if (e.target.classList.contains("content_button")) {
       let clickedButton = e.target;
       removeClassSelectedButton();
