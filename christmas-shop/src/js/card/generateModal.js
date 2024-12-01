@@ -1,3 +1,5 @@
+import { getModalContainer } from "./renderModal";
+
 export const generateModal = ({ id, name, description, category, superpowers }) => {
   let template = "";
   const modal = document.createElement("section");
@@ -18,18 +20,15 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
     },
   };
 
-  template += `<div class="background-modal}">`;
-  template += `<div class="modal">`;
-
-  template += `<div class="button-close">`;
-  template += `<div class="button-close-cross">`;
-  template += `</div>`;
-  template += `</div>`;
-
+  template += `<div class="background-modal">`;
+  template += `<div class="modal" onclick="event.stopPropagation()">`;
+  template += `<div class="modal-button-close">
+                <div class="modal-button-close-cross">
+               </div>
+             </div>`;
   if (category && classByCategory[category]) {
     template += `<div class="${classByCategory[category].img}"></div>`;
   }
-
   template += `<div class="card-modal-description">`;
   if (category && classByCategory[category]) {
     template += `<h4 class="card-categories ${classByCategory[category].text}">${category}</h4>`;
@@ -37,7 +36,6 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
   name && (template += `<h3 class="card-name">${name}</h3>`);
   description && (template += `<p class="card-description-text">${description}</p>`);
   template += `<h4 class="superpower-title">Adds superpowers to:</h4>`;
-
   name &&
     (template += `<div class="superpower-section">
   <div class="superpower-name">Live</div>
@@ -86,11 +84,26 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
   <div class="snowflake"></div>
   </div>
   </div>`);
-
   template += `</div>`;
   template += `</div>`;
   template += `</div>`;
-
   modal.innerHTML = template;
+
+  const closeModalWindow = () => {
+    const modal_root = getModalContainer();
+    modal_root.innerHTML = "";
+    document.removeEventListener("keypress", handleKeyPress);
+  };
+  const closeButton = modal.querySelector(".modal-button-close");
+  closeButton.addEventListener("click", () => closeModalWindow());
+
+  const backgroundCloseModal = modal.querySelector(".background-modal");
+  backgroundCloseModal.addEventListener("click", () => closeModalWindow());
+
+  const handleKeyPress = (e) => {
+    if (e.code === "Escape") closeModalWindow();
+  };
+  document.addEventListener("keydown", handleKeyPress);
+
   return modal;
 };
