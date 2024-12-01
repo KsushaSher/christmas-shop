@@ -1,18 +1,25 @@
-// import { data } from "./data.js";
 import { generateCard } from "./generateCard.js";
 
-export const renderCards = (data) => {
+export const renderCards = (data, random = false) => {
   if (Array.isArray(data) && data.length > 0) {
-    renderCardsToDom(data);
+    renderCardsToDom(data, random);
   }
 };
 
-const renderCardsToDom = (data) => {
-  let cardsWrapper = getCardWrapper();
+const renderCardsToDom = (data, random) => {
+  const cardsWrapper = getCardWrapper();
   const cards = data.map(generateCard);
-  cards.forEach((card) => {
-    cardsWrapper.append(card);
-  });
+
+  if (random) {
+    const randomCards = getRandomArrayCards(cards);
+    randomCards.forEach((randomCard) => {
+      cardsWrapper.append(randomCard);
+    });
+  } else {
+    cards.forEach((card) => {
+      cardsWrapper.append(card);
+    });
+  }
 };
 
 const getCardWrapper = () => {
@@ -21,4 +28,7 @@ const getCardWrapper = () => {
   return cardContainer;
 };
 
+const getRandomArrayCards = (data) => {
+  return [...data].sort(() => Math.random() - 0.5);
+};
 renderCards();

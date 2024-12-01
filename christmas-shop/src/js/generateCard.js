@@ -52,7 +52,7 @@
 export const generateCard = ({ id, name, description, category, superpowers }) => {
   let template = "";
   let card = document.createElement("div");
-  let currentCategory = {
+  let classByCategory = {
     ["For Work"]: {
       img: "image_gift-for-work",
       text: "text-work",
@@ -70,14 +70,14 @@ export const generateCard = ({ id, name, description, category, superpowers }) =
   card.className = "card";
   card.setAttribute("data-id", id);
 
-  if (category && currentCategory[category]) {
-    template += `<div class="${currentCategory[category].img}"></div>`;
+  if (category && classByCategory[category]) {
+    template += `<div class="${classByCategory[category].img}"></div>`;
   }
   if (category || name) {
     template += `<div class="card-description">`;
 
-    if (category && currentCategory[category]) {
-      template += `<h4 class="description-text ${currentCategory[category].text}">${category}</h4>`;
+    if (category && classByCategory[category]) {
+      template += `<h4 class="description-text ${classByCategory[category].text}">${category}</h4>`;
     }
 
     name && (template += `<h3>${name}</h3>`);

@@ -26,7 +26,7 @@ const selectClickedButton = (clickedButton) => {
   clickedButton.classList.add("button-selected");
 };
 const showAllCards = () => {
-  renderCards(data);
+  renderCards(data, true);
 };
 const filterCardBySelectedButton = (selectedButton) => {
   const filteredArray = data.filter(
