@@ -40,6 +40,7 @@
     transition: 0.5s;
   }
   li a {
+    @include action_small();
     display: inline-block;
     text-decoration: none;
     color: $color-text-dark;
@@ -85,6 +86,7 @@
     }
   }
 }
+
 .burger {
   display: none;
   @media (max-width: 768px) {

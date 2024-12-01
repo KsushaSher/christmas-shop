@@ -8,6 +8,7 @@ export const renderCards = (data, random = false) => {
 
 const renderCardsToDom = (data, random) => {
   const cardsWrapper = getCardWrapper();
+  if (!cardsWrapper) return;
   const cards = data.map(generateCard);
 
   if (random) {
@@ -24,6 +25,9 @@ const renderCardsToDom = (data, random) => {
 
 const getCardWrapper = () => {
   const cardContainer = document.querySelector(".gifts__cards");
+  if (!cardContainer) {
+    return null;
+  }
   cardContainer.innerHTML = "";
   return cardContainer;
 };
@@ -31,4 +35,4 @@ const getCardWrapper = () => {
 const getRandomArrayCards = (data) => {
   return [...data].sort(() => Math.random() - 0.5);
 };
-renderCards();
+// renderCards();

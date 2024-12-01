@@ -1,7 +1,12 @@
 export const toggleClass = (element, className) => {
   const isActive = element.classList.contains(className);
-  if (isActive) element.classList.remove(className);
-  else element.classList.add(className);
+  if (isActive) {
+    element.classList.remove(className);
+    document.querySelector("body").classList.remove("body-no-scroll");
+  } else {
+    element.classList.add(className);
+    document.querySelector("body").classList.add("body-no-scroll");
+  }
 };
 const navMenu = document.querySelector(".navigation");
 const burgerMenu = document.querySelector(".burger");
@@ -18,3 +23,13 @@ burgerMenu.addEventListener("click", () => {
     burgerMenu.classList.remove("active");
   });
 });
+
+const deleteClassActive = () => {
+  if (window.innerWidth > 768) {
+    const activeElements = document.querySelectorAll(".active");
+    activeElements.forEach((el) => {
+      el.classList.remove("active");
+    });
+  }
+};
+window.addEventListener("resize", deleteClassActive);
