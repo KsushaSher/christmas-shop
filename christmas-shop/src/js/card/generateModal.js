@@ -1,7 +1,7 @@
 import { getModalContainer } from "./renderModal";
 
 export const generateModal = ({ id, name, description, category, superpowers }) => {
-  // start active gen Snowflakes
+  // start active Snowflakes
   const genSnowflakes = (str) => {
     let notActiveSnowflakes = [false, false, false, false, false];
     let count = +str.slice(1, 2);
@@ -10,7 +10,7 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
       return false;
     });
   };
-  // end active gen Snowflakes
+  // end active Snowflakes
 
   let template = "";
   const modal = document.createElement("section");
@@ -97,6 +97,7 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
     const modal_root = getModalContainer();
     modal_root.innerHTML = "";
     document.removeEventListener("keypress", handleKeyPress);
+    document.querySelector("body").classList.remove("body-no-scroll");
   };
   const closeButton = modal.querySelector(".modal-button-close");
   closeButton.addEventListener("click", () => closeModalWindow());
