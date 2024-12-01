@@ -2,7 +2,7 @@
 .best-gifts {
   display: flex;
   padding: 60px 0;
-  background-image: url("../src/assets/bg-snow.png");
+  background-image: url("../assets/bg-snow.png");
   background-color: $color-primary;
   max-width: 1440px;
   margin: 0 auto;
@@ -38,21 +38,21 @@
   }
 }
 .image_gift-for-work {
-  background-image: url("../src/assets/gift-for-work.png");
+  background-image: url("../assets/gift-for-work.png");
   height: 230px;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
 }
 .image_gift-for-health {
-  background-image: url("../src/assets/gift-for-health.png");
+  background-image: url("../assets/gift-for-health.png");
   height: 230px;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
 }
 .image_gift-for-harmony {
-  background-image: url("../src/assets/gift-for-harmony.png");
+  background-image: url("../assets/gift-for-harmony.png");
   height: 230px;
   background-position: center;
   background-repeat: no-repeat;
@@ -65,16 +65,16 @@
   background-color: $color-static-white;
   border-radius: 20px;
 }
-.text-work {
+.category-work {
   margin: 0;
   color: $color-tag-purple;
   padding-bottom: 8px;
 }
-.text-health {
+.category-health {
   color: $color-tag-green;
   padding-bottom: 8px;
 }
-.text-harmony {
+.category-harmony {
   color: $color-tag-pink;
   padding-bottom: 8px;
 }

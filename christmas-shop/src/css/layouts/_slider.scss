@@ -3,7 +3,7 @@
   margin: 0 auto;
   padding: 60px 0;
   max-width: 1440px;
-  background-image: url("../src/assets/bg-snow.png");
+  background-image: url("../assets/bg-snow.png");
   background-color: $color-primary;
   background-position: center;
   background-repeat: no-repeat;
@@ -39,7 +39,7 @@
   color: $color-static-white;
 }
 .picture_snowman {
-  background-image: url("../src/assets/snowman.png");
+  background-image: url("../assets/snowman.png");
   height: 200px;
   width: 200px;
   background-repeat: no-repeat;
@@ -48,7 +48,7 @@
   flex-shrink: 0;
 }
 .picture_christmas-trees {
-  background-image: url("../src/assets/christmas-trees.png");
+  background-image: url("../assets/christmas-trees.png");
   height: 200px;
   width: 200px;
   background-repeat: no-repeat;
@@ -57,7 +57,7 @@
   flex-shrink: 0;
 }
 .picture_christmas-tree-ball {
-  background-image: url("../src/assets/christmas-tree-ball.png");
+  background-image: url("../assets/christmas-tree-ball.png");
   height: 200px;
   width: 200px;
   background-repeat: no-repeat;

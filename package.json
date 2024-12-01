@@ -4,7 +4,7 @@
     "webpack": "^5.96.1"
   },
   "scripts": {
-    "style": "sass --watch christmas-shop/css/style.scss christmas-shop/css/style.css",
+    "style": "sass --watch christmas-shop/src/css/style.scss christmas-shop/src/css/style.css",
     "build": "webpack",
     "dev": "webpack --watch"
   },

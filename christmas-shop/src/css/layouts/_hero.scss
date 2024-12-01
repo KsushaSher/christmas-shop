@@ -3,7 +3,7 @@
 .hero {
   display: flex;
   align-items: center;
-  background-image: url("../src/assets/bg-ball.png"), url("../src/assets/bg-snow.png");
+  background-image: url("../assets/bg-ball.png"), url("../assets/bg-snow.png");
   background-color: $color-primary;
   border-radius: 20px 20px 0 0;
   height: 524px;
