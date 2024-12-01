@@ -6,4 +6,4 @@ export const renderModal = (card) => {
   container.append(modal);
 };
 
-const getModalContainer = () => document.querySelector(".modal_root");
+export const getModalContainer = () => document.querySelector(".modal_root");
