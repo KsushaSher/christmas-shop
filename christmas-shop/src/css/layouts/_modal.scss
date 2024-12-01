@@ -19,7 +19,6 @@
   margin: 12px;
   width: 40px;
   height: 40px;
-  // background-color: rgb(167, 167, 167);
   .modal-button-close-cross {
     position: relative;
     margin: 10px;
@@ -54,22 +53,13 @@
   position: relative;
   background-color: $color-content-background;
   border-radius: 20px;
-  // overflow: auto;
-  //   overflow: hidden;
-  //   flex-grow: 0;
-  //   flex-shrink: 0;
   max-width: 400px;
   height: 514px;
   transition: 0.5s;
-  //   @media (hover: hover) and (pointer: fine) {
-  //     &:hover {
-  //       color: $color-primary;
-  //       cursor: pointer;
-  //     }
+  margin: 8px;
 }
 .card-modal-description {
   box-sizing: border-box;
-  // height: 112px;
   padding: 20px;
   background-color: $color-static-white;
   border-radius: 20px;
