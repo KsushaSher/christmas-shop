@@ -13,15 +13,15 @@
 //     let currentCategory = {
 //       ["For Work"]: {
 //         img: "image_gift-for-work",
-//         text: "text-work",
+//         text: "category-work",
 //       },
 //       ["For Health"]: {
 //         img: "image_gift-for-health",
-//         text: "text-health",
+//         text: "category-health",
 //       },
 //       ["For Harmony"]: {
 //         img: "image_gift-for-harmony",
-//         text: "text-harmony",
+//         text: "category-harmony",
 //       },
 //     };
 
@@ -35,7 +35,7 @@
 //       template += `<div class="card-description">`;
 
 //       if (this.category && currentCategory[this.category]) {
-//         template += `<h4 class="description-text ${currentCategory[this.category].text}">${
+//         template += `<h4 class="card-categories ${currentCategory[this.category].text}">${
 //           this.category
 //         }</h4>`;
 //       }
@@ -55,15 +55,15 @@ export const generateCard = ({ id, name, description, category, superpowers }) =
   let classByCategory = {
     ["For Work"]: {
       img: "image_gift-for-work",
-      text: "text-work",
+      text: "category-work",
     },
     ["For Health"]: {
       img: "image_gift-for-health",
-      text: "text-health",
+      text: "category-health",
     },
     ["For Harmony"]: {
       img: "image_gift-for-harmony",
-      text: "text-harmony",
+      text: "category-harmony",
     },
   };
 
@@ -77,10 +77,10 @@ export const generateCard = ({ id, name, description, category, superpowers }) =
     template += `<div class="card-description">`;
 
     if (category && classByCategory[category]) {
-      template += `<h4 class="description-text ${classByCategory[category].text}">${category}</h4>`;
+      template += `<h4 class="card-categories ${classByCategory[category].text}">${category}</h4>`;
     }
 
-    name && (template += `<h3>${name}</h3>`);
+    name && (template += `<h3 class="card-name">${name}</h3>`);
 
     template += `</div>`;
   }
