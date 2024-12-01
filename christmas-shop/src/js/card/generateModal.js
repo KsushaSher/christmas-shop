@@ -1,6 +1,17 @@
 import { getModalContainer } from "./renderModal";
 
 export const generateModal = ({ id, name, description, category, superpowers }) => {
+  // start active gen Snowflakes
+  const genSnowflakes = (str) => {
+    let notActiveSnowflakes = [false, false, false, false, false];
+    let count = +str.slice(1, 2);
+    return notActiveSnowflakes.map((item, index) => {
+      if (index < count) return true;
+      return false;
+    });
+  };
+  // end active gen Snowflakes
+
   let template = "";
   const modal = document.createElement("section");
   modal.className = "background-modal";
@@ -41,11 +52,9 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
   <div class="superpower-name">Live</div>
   <div class="superpower-amount">${superpowers.live}</div>
   <div class="superpower-snowflakes">
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
+  ${genSnowflakes(superpowers.live)
+    .map((item) => `<div class="${item ? "snowflake snowflake-active" : "snowflake"}"></div>`)
+    .join("")}
   </div>
   </div>
 
@@ -53,11 +62,9 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
   <div class="superpower-name">Create</div>
   <div class="superpower-amount">${superpowers.create}</div>
   <div class="superpower-snowflakes">
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
+  ${genSnowflakes(superpowers.create)
+    .map((item) => `<div class="${item ? "snowflake snowflake-active" : "snowflake"}"></div>`)
+    .join("")}
   </div>
   </div>
 
@@ -65,11 +72,9 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
   <div class="superpower-name">Love</div>
   <div class="superpower-amount">${superpowers.love}</div>
   <div class="superpower-snowflakes">
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
+  ${genSnowflakes(superpowers.love)
+    .map((item) => `<div class="${item ? "snowflake snowflake-active" : "snowflake"}"></div>`)
+    .join("")}
   </div>
   </div>
 
@@ -77,11 +82,9 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
   <div class="superpower-name">Dream</div>
   <div class="superpower-amount">${superpowers.dream}</div>
   <div class="superpower-snowflakes">
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
-  <div class="snowflake"></div>
+  ${genSnowflakes(superpowers.dream)
+    .map((item) => `<div class="${item ? "snowflake snowflake-active" : "snowflake"}"></div>`)
+    .join("")}
   </div>
   </div>`);
   template += `</div>`;
@@ -89,6 +92,7 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
   template += `</div>`;
   modal.innerHTML = template;
 
+  // start close modal
   const closeModalWindow = () => {
     const modal_root = getModalContainer();
     modal_root.innerHTML = "";
@@ -104,6 +108,7 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
     if (e.code === "Escape") closeModalWindow();
   };
   document.addEventListener("keydown", handleKeyPress);
+  // end close modal
 
   return modal;
 };
