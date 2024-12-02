@@ -424,11 +424,17 @@ h4 {
 }
 
 .slider__row {
+  padding-top: 20px;
+  width: 100%;
+}
+
+.slider__row_line {
+  position: relative;
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
   gap: 20px;
-  padding-top: 20px;
+  transition: transform 0.8s ease;
 }
 
 .row_text {
@@ -470,6 +476,16 @@ h4 {
   flex-shrink: 0;
 }
 
+.picture_fairytale-house {
+  background-image: url("../assets/fairytale-house.png");
+  height: 200px;
+  width: 200px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
 .arrows {
   padding-top: 20px;
   display: flex;
@@ -486,24 +502,22 @@ h4 {
   width: 56px;
   border-radius: 20px;
   background-color: transparent;
-}
-
-.left-arrow {
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  color: rgba(255, 255, 255, 0.4);
-}
-
-.right-arrow {
   color: #ffffff;
   border: 1px solid #ffffff;
   cursor: pointer;
-  transition: 0.5s;
+  transition: transform 0.8s ease;
 }
 @media (hover: hover) and (pointer: fine) {
-  .right-arrow:hover {
+  .slider__button:hover {
     background-color: #ffffff;
     color: #ff4646;
   }
+}
+
+.disable_slider__button {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.4);
+  pointer-events: none;
 }
 
 .best-gifts {
