@@ -1,4 +1,5 @@
 import { getModalContainer } from "./renderModal";
+import { getModalContainerHome } from "./renderModal";
 
 export const generateModal = ({ id, name, description, category, superpowers }) => {
   // start active Snowflakes
@@ -94,7 +95,8 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
 
   // start close modal
   const closeModalWindow = () => {
-    const modal_root = getModalContainer();
+    const modal_root = getModalContainer() || getModalContainerHome();
+    console.log(modal_root);
     modal_root.innerHTML = "";
     document.removeEventListener("keypress", handleKeyPress);
     document.querySelector("body").classList.remove("body-no-scroll");
