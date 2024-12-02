@@ -138,15 +138,9 @@ h4 {
 .navigation .nav_item_active a {
   color: #ff4646;
 }
-<<<<<<< HEAD
-@media (max-width: 768px) {
-  .navigation {
-    display: none;
-=======
 @media (hover: hover) and (pointer: fine) {
   .navigation li:hover {
     background-color: rgba(255, 70, 70, 0.1019607843);
->>>>>>> 6e8284c (feat: functionality for burger menu)
   }
   .navigation li:hover a {
     color: #ff4646;
