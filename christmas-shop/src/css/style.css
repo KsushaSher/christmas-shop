@@ -929,6 +929,34 @@ h4 {
   display: none;
 }
 
+.arrow-up-button {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  width: 56px;
+  height: 56px;
+  border: #ff4646 1px solid;
+  border-radius: 50%;
+  right: 30px;
+  bottom: 30px;
+  background-color: #ffffff;
+  transition: 2s all linear;
+}
+.arrow-up-button .arrow-up {
+  background-image: url("../assets/svg/arrow-up.svg");
+  height: 24px;
+  width: 24px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.active-arrow-up {
+  display: flex;
+  transition: 2s all linear;
+}
+
 .background-modal {
   position: fixed;
   top: 0;
