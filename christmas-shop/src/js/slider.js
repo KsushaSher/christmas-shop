@@ -32,13 +32,15 @@ function moveSlider(direction) {
 function initSlider() {
   countClick = window.innerWidth > 768 ? 3 : 6;
   currentPosition = 0;
-  sliderLine.style.transform = "translateX(0)";
-  calculateClickWidth();
-  updateButtons();
+  if (sliderLine) {
+    sliderLine.style.transform = "translateX(0)";
+    calculateClickWidth();
+    updateButtons();
+  }
 }
 
-prevArrow.addEventListener("click", () => moveSlider(-1));
-nextArrow.addEventListener("click", () => moveSlider(1));
+prevArrow?.addEventListener("click", () => moveSlider(-1));
+nextArrow?.addEventListener("click", () => moveSlider(1));
 window.addEventListener("resize", initSlider);
 
 initSlider();

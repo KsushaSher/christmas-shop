@@ -31,7 +31,6 @@ const filterCardBySelectedButton = (selectedButton) => {
   const filteredArray = data.filter(
     (item) => item.category.toUpperCase() === selectedButton.toUpperCase()
   );
-  console.log("filteredArray");
   renderCards(filteredArray);
 };
 addButtonsClickHandler();
