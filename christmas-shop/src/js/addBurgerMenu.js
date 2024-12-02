@@ -22,6 +22,7 @@ burgerMenu.addEventListener("click", () => {
   i.addEventListener("click", () => {
     navMenu.classList.remove("active");
     burgerMenu.classList.remove("active");
+    document.querySelector("body").classList.remove("body-no-scroll");
   });
 });
 
