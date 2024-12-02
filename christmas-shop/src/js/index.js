@@ -3,6 +3,7 @@ import { renderCards } from "./renderCards";
 import { data } from "./data.js";
 import { modal } from "./card/generateModal.js";
 import "./addBurgerMenu.js";
+import "./timer.js";
 
 window.onload = function () {
   renderCards(data, true);
