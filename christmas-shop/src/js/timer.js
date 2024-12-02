@@ -13,10 +13,12 @@ export function getTimeToNewYear() {
   const minutes = Math.floor((diff / 1000 / 60) % 60);
   const seconds = Math.floor((diff / 1000) % 60);
 
-  days_root.innerHTML = days;
-  hours_root.innerHTML = hours;
-  minutes_root.innerHTML = minutes;
-  seconds_root.innerHTML = seconds;
+  if (days_root) {
+    days_root.innerHTML = days;
+    hours_root.innerHTML = hours;
+    minutes_root.innerHTML = minutes;
+    seconds_root.innerHTML = seconds;
+  }
 }
 
 setInterval(getTimeToNewYear, 1000);
