@@ -35,8 +35,6 @@ export const generateModal = ({ id, name, description, category, superpowers }) 
   template += `<div class="background-modal">`;
   template += `<div class="modal" onclick="event.stopPropagation()">`;
   template += `<div class="modal-button-close">
-                <div class="modal-button-close-cross">
-               </div>
              </div>`;
   if (category && classByCategory[category]) {
     template += `<div class="${classByCategory[category].img}"></div>`;
