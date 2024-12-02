@@ -15,6 +15,7 @@ const navLinks = document.querySelectorAll(".nav_item");
 burgerMenu.addEventListener("click", () => {
   toggleClass(navMenu, "active");
   toggleClass(burgerMenu, "active");
+  window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
 [...navLinks].forEach((i) => {
