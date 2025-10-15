@@ -1,4 +1,5 @@
-@import "../abstract/constants";
+@use "../abstract/constants" as *;
+
 .cta {
   display: flex;
   justify-content: center;

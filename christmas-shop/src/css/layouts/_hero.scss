@@ -1,4 +1,4 @@
-@import "../abstract/constants";
+@use "../abstract/constants" as *;
 
 .hero {
   display: flex;

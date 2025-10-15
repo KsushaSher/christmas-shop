@@ -4,9 +4,8 @@ const minutes_root = document.querySelector(".timer-minutes");
 const seconds_root = document.querySelector(".timer-seconds");
 
 export function getTimeToNewYear() {
-  const now = new Date().toLocaleString("en-US", { timeZone: "Europe/Minsk" });
-  const belarusTime = new Date(now);
-  const newYear = new Date("2025-01-01T00:00:00-00:00");
+  const belarusTime = new Date();
+  const newYear = new Date(Date.UTC(2025, 11, 31, 21, 0, 0));
   const diff = newYear - belarusTime;
 
   const days = Math.floor(diff / 1000 / 60 / 60 / 24);
@@ -15,10 +14,10 @@ export function getTimeToNewYear() {
   const seconds = Math.floor((diff / 1000) % 60);
 
   if (days_root) {
-    days_root.innerHTML = days;
-    hours_root.innerHTML = hours;
-    minutes_root.innerHTML = minutes;
-    seconds_root.innerHTML = seconds;
+    days_root.innerHTML = days.toString().padStart(2, "0");
+    hours_root.innerHTML = hours.toString().padStart(2, "0");
+    minutes_root.innerHTML = minutes.toString().padStart(2, "0");
+    seconds_root.innerHTML = seconds.toString().padStart(2, "0");
   }
 }
 

@@ -1,4 +1,5 @@
-@import "../abstract/constants";
+@use "../abstract/constants" as *;
+
 .best-gifts {
   display: flex;
   padding: 60px 0;

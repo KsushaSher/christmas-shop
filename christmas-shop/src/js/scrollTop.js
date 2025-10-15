@@ -11,7 +11,7 @@ const moveToTop = () => {
 };
 
 const addButton = () => {
-  if (window.scrollY > 300 && arrowUp && window.innerWidth <= 768) {
+  if (window.scrollY >= 300 && arrowUp && window.innerWidth <= 768) {
     arrowUp.classList.add("active-arrow-up");
     arrowUp.removeEventListener("click", moveToTop);
     arrowUp.addEventListener("click", moveToTop);
